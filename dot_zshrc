@@ -188,3 +188,7 @@ display_welcome_message
 
 # Cleanup global variables so they don't linger in the shell environment
 unset ZSH_MISSING_CMDS
+
+# Allow comments in interactive shells so pasted command snippets
+# containing "# ..." lines work the same way as in bash
+setopt interactive_comments
